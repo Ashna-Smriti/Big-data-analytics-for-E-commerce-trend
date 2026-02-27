@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Streamlit
+.streamlit/
+static/
+
+# Data
+# amazon_products_sales_data_cleaned.csv
+
+# System
+.DS_Store
+Thumbs.db
